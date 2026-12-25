@@ -1,12 +1,10 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
+// Emberfall Open World entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
+// modules, no library and no network request), and this program hands it in. It copies game/ and
 // screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// judge reads, with the vendored make.fun library. Emberfall is a 3200x2400 open world: eight
+// landmarks, a day/night cycle, villagers with quest lines, 24 ember shards to collect, a boat
+// and a cart, a minimap with the quest route, a compass arrow, and a win state at Dragon Ruins.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
